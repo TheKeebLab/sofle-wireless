@@ -38,7 +38,7 @@ keymap file.
 
 | Path | What |
 |---|---|
-| `config/` | The keymaps, `sofle.conf` (features), `tkl_power.dtsi` (switch-off and wake-up keys), `tkl_brightness.dtsi` (screen brightness key), `west.yml` (ZMK version) |
+| `config/` | The keymaps, `sofle.conf` (features), `sofle_left.conf` (left half only), `tkl_power.dtsi` (switch-off and wake-up keys), `tkl_brightness.dtsi` (screen brightness key), `west.yml` (ZMK version) |
 | `module/` | Behaviors the keymap uses: the screen brightness key, `wheel_step` (one mouse-wheel step per knob notch) |
 | `build.yaml` | What GitHub Actions builds |
 
